@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xizmatlar — Dr. Ozodbek Ahunov</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        slatebrand: { 950: '#0b1922', 900: '#102430' },
+                        deepteal: { 800: '#115e59', 700: '#0f766e', 50: '#f0fdfa' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="./index.html" class="flex items-center gap-3">
+                <img src="./logo.jpg" alt="Logotip" class="w-12 h-12 rounded-full object-cover border-2 border-deepteal-700">
+                <div>
+                    <span class="block font-bold text-slatebrand-900">Dr. Ozodbek Ahunov</span>
+                    <span class="block text-xs text-slate-500 uppercase">Girudoterapiya va Hijoma</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-sm">
+                <a href="./index.html" class="font-medium text-slate-700 hover:text-deepteal-700">Bosh sahifa</a>
+                <a href="./biz-haqimizda.html" class="font-medium text-slate-700 hover:text-deepteal-700">Biz haqimizda</a>
+                <a href="./xizmatlar.html" class="font-semibold text-deepteal-700">Xizmatlar</a>
+                <a href="./aloqa.html" class="font-medium text-slate-700 hover:text-deepteal-700">Aloqa</a>
+            </nav>
+            <button type="button" onclick="if (history.length > 1) { history.back(); } else { window.location.href='./index.html'; }" class="md:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-100 text-slatebrand-900 text-sm font-medium border border-slate-200 hover:bg-slate-200">
+                <span>&larr;</span>
+                <span>Orqaga</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <article id="zuluk" class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <img src="./zuluk.jpg.webp" alt="Girudoterapiya — zuluk bilan davolash" class="w-full h-60 object-cover">
+                <div class="p-7">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-deepteal-700">Girudoterapiya</span>
+                    <h1 class="text-2xl font-bold text-slatebrand-900 mt-1 mb-3">Zuluk bilan davolash</h1>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Tibbiy zuluklar yordamida qon aylanishini yaxshilash, varikoz, gipertoniya, osteoxondroz va yallig'lanishlarda samarali muolaja.
+                    </p>
+                    <a href="./aloqa.html" class="inline-block px-5 py-2.5 rounded-lg bg-deepteal-700 text-white text-sm font-semibold hover:bg-deepteal-800">Qabulga yozilish</a>
+                </div>
+            </article>
+
+            <article id="hijoma" class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
+                <img src="./hijoma.jpg.webp" alt="Hijoma terapiyasi" class="w-full h-60 object-cover">
+                <div class="p-7">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-deepteal-700">Hijoma</span>
+                    <h2 class="text-2xl font-bold text-slatebrand-900 mt-1 mb-3">Hijoma terapiyasi</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Bir martalik steril bankalar va lezviyalar bilan organizmni tozalash, mushak og'riqlarini kamaytirish va umumiy quvvatni tiklash.
+                    </p>
+                    <a href="./aloqa.html" class="inline-block px-5 py-2.5 rounded-lg bg-slatebrand-900 text-white text-sm font-semibold hover:bg-deepteal-700">Qabulga yozilish</a>
+                </div>
+            </article>
+        </div>
+
+        <section id="zuluk-parhez" class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-sm">
+            <span class="text-xs font-semibold uppercase tracking-widest text-deepteal-700">Muolajadan keyingi tartib</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slatebrand-900 mt-1 mb-6">Zuluk olgandan keyin nima yeyish kerak va nima mumkin emas?</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 rounded-2xl bg-deepteal-50 border border-deepteal-700/20">
+                    <h3 class="text-lg font-bold text-deepteal-800 mb-3">Nima yeyish va ichish kerak (tavsiya etiladi)</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li>• <strong>Ko'proq toza suv</strong> va iliq suyuqliklar (qon aylanishi va tiklanish uchun).</li>
+                        <li>• <strong>Yengil sho'rvalar</strong> va bug'da pishirilgan sabzavotlar.</li>
+                        <li>• <strong>Temirga boy mahsulotlar:</strong> yog'siz mol go'shti, jigar (shifokor ruxsatida), grechka, olma, anor.</li>
+                        <li>• <strong>Ko'katlar va limonli choy</strong> (me'yorida).</li>
+                    </ul>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-rose-50 border border-rose-200">
+                    <h3 class="text-lg font-bold text-rose-800 mb-3">Nima yeyish va ichish mumkin emas (cheklanadi)</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li>• <strong>Spirtli ichimliklar</strong> va kashandalik (kamida 1–2 kun).</li>
+                        <li>• <strong>Juda achchiq, sho'r, dudlangan</strong> va fast-fud taomlar.</li>
+                        <li>• <strong>O'ta yog'li va og'ir qovurilgan</strong> ovqatlar (jigar va oshqozonga zo'riqish beradi).</li>
+                        <li>• <strong>Gazlangan ichimliklar</strong> va ortiqcha shirinliklar.</li>
+                        <li>• <strong>Qonni kuchli suyultiruvchi qo'shimchalar</strong> — faqat shifokor ko'rsatmasi bilan.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-500 mt-6">
+                Eslatma: Muolaja joyini kamida 24 soat ho'llamang, qon sizishi bo'lsa steril bog'lamni almashtiring va shaxsiy holatingiz bo'yicha shifokor ko'rsatmasiga amal qiling.
+            </p>
+        </section>
+
+        <!-- Telefonda pastki orqaga qaytish tugmasi -->
+        <div class="md:hidden pt-2">
+            <button type="button" onclick="if (history.length > 1) { history.back(); } else { window.location.href='./index.html'; }" class="w-full py-3.5 rounded-xl bg-slatebrand-900 text-white font-semibold text-sm flex items-center justify-center gap-2">
+                <span>&larr;</span>
+                <span>Orqaga qaytish</span>
+            </button>
+        </div>
+    </main>
+
+    <footer class="bg-slatebrand-950 text-slate-300 py-8 text-center text-xs px-4">
+        &copy; 2026 Dr. Ozodbek Ahunov Mamirovich. Qabul: Dushanba va Payshanba, 08:00 – 17:00.
+    </footer>
+</body>
+</html>

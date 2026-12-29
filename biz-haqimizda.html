@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda — Dr. Ozodbek Ahunov</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        slatebrand: { 950: '#0b1922', 900: '#102430' },
+                        deepteal: { 800: '#115e59', 700: '#0f766e', 50: '#f0fdfa' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="./index.html" class="flex items-center gap-3">
+                <img src="./logo.jpg" alt="Logotip" class="w-12 h-12 rounded-full object-cover border-2 border-deepteal-700">
+                <div>
+                    <span class="block font-bold text-slatebrand-900">Dr. Ozodbek Ahunov</span>
+                    <span class="block text-xs text-slate-500 uppercase">Girudoterapiya va Hijoma</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-7 text-sm">
+                <a href="./index.html" class="font-medium text-slate-700 hover:text-deepteal-700">Bosh sahifa</a>
+                <a href="./biz-haqimizda.html" class="font-semibold text-deepteal-700">Biz haqimizda</a>
+                <a href="./xizmatlar.html" class="font-medium text-slate-700 hover:text-deepteal-700">Xizmatlar</a>
+                <a href="./aloqa.html" class="font-medium text-slate-700 hover:text-deepteal-700">Aloqa</a>
+            </nav>
+            <button type="button" onclick="if (history.length > 1) { history.back(); } else { window.location.href='./index.html'; }" class="md:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-100 text-slatebrand-900 text-sm font-medium border border-slate-200 hover:bg-slate-200">
+                <span>&larr;</span>
+                <span>Orqaga</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-10">
+        <!-- Shifokor haqida -->
+        <div class="bg-slate-50 rounded-3xl border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 bg-slatebrand-900">
+                <img src="./d.jpg" alt="Ozodbek Ahunov Mamirovich" class="w-full h-full min-h-[380px] object-cover object-top">
+            </div>
+            <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
+                <span class="text-xs font-semibold uppercase tracking-widest text-deepteal-700 mb-2">Mutaxassis haqida</span>
+                <h1 class="text-3xl font-bold text-slatebrand-900 mb-4">Ozodbek Ahunov Mamirovich</h1>
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    An'anaviy tabobat va zamonaviy klinik xavfsizlik tamoyillarini uyg'unlashtirgan holda girudoterapiya (zuluk bilan davolash) va hijoma muolajalarini olib boruvchi shifokor.
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                    Har bir bemorning qon bosimi, umumiy holati va ko'rsatmalari qabul oldidan tekshiriladi. Faqat bir martalik steril anjomlar va tibbiy zuluklar ishlatiladi.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-200">
+                    <div class="p-4 rounded-xl bg-white border border-slate-200">
+                        <span class="block text-xs text-slate-500 uppercase">Ish kunlari</span>
+                        <span class="block text-sm font-bold text-slatebrand-900 mt-1">Dushanba va Payshanba</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white border border-slate-200">
+                        <span class="block text-xs text-slate-500 uppercase">Qabul soati</span>
+                        <span class="block text-sm font-bold text-slatebrand-900 mt-1">08:00 – 17:00</span>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white border border-slate-200">
+                        <span class="block text-xs text-slate-500 uppercase">Aloqa</span>
+                        <span class="block text-sm font-bold text-slatebrand-900 mt-1">+998 90 784 90 91<br>+998 94 014 71 36</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ayol mutaxassislar haqida -->
+        <section class="bg-deepteal-50 rounded-3xl border border-deepteal-700/20 p-8 sm:p-10">
+            <span class="text-xs font-semibold uppercase tracking-widest text-deepteal-700 mb-2 block">Ayol bemorlar uchun qulaylik</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slatebrand-900 mb-3">Ayol mutaxassislarimiz ham bor</h2>
+            <p class="text-slate-700 leading-relaxed mb-6 max-w-3xl">
+                Markazimizda ayol bemorlar uchun maxsus malakali ayol mutaxassislarimiz ham faoliyat yuritadi. Barcha muolajalar qulay, xavfsiz va steril sharoitda olib boriladi.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl">
+                <div class="p-4 rounded-xl bg-white border border-deepteal-700/20">
+                    <span class="block text-xs text-slate-500 uppercase">Ayollar uchun qabul kunlari</span>
+                    <span class="block text-base font-bold text-slatebrand-900 mt-1">Seshanba, Juma va Yakshanba</span>
+                </div>
+                <div class="p-4 rounded-xl bg-white border border-deepteal-700/20">
+                    <span class="block text-xs text-slate-500 uppercase">Ishlash vaqti</span>
+                    <span class="block text-base font-bold text-slatebrand-900 mt-1">08:00 – 17:00</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Telefonda pastki orqaga qaytish tugmasi -->
+        <div class="md:hidden pt-2">
+            <button type="button" onclick="if (history.length > 1) { history.back(); } else { window.location.href='./index.html'; }" class="w-full py-3.5 rounded-xl bg-slatebrand-900 text-white font-semibold text-sm flex items-center justify-center gap-2">
+                <span>&larr;</span>
+                <span>Orqaga qaytish</span>
+            </button>
+        </div>
+    </main>
+
+    <footer class="bg-slatebrand-950 text-slate-300 py-8 text-center text-xs px-4">
+        &copy; 2026 Dr. Ozodbek Ahunov Mamirovich. Dushanba–Payshanba (08:00–17:00) | Ayol mutaxassislar: Seshanba, Juma, Yakshanba (08:00–17:00).
+    </footer>
+</body>
+</html>
